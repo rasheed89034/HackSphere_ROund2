@@ -1,0 +1,4 @@
+node_modules
+dist
+leaderboard-data.json
+.env
